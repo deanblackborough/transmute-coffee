@@ -51,7 +51,7 @@ foreach ($groups as $group) {
             'number' => 1,
             'id' => 'major-projects-title',
             'title' => 'Major projects',
-            'blurb' => 'The two big ones: the open source API behind Costs to Expect, and Prune, a live 2D editor and runtime.',
+            'blurb' => 'The two big ones: Prune, a live 2D editor and runtime, and the open source API behind Costs to Expect.',
         ]) ?>
         <div class="mt-10 space-y-6">
 <?php foreach ($featured as $i => $project): ?>

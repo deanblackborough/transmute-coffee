@@ -16,6 +16,26 @@ $cte = 'https://github.com/costs-to-expect/';
 $dlayer = 'https://github.com/dlayer/';
 
 return [
+    // ------------------------------------------------------------------------------------ Major projects
+    // The featured projects are shown in the order they appear in this file, so Prune comes first.
+    [
+        'slug' => 'prune',
+        'section' => 'games',
+        'featured' => true,
+        'name' => 'Prune',
+        'kind' => 'Editor + runtime',
+        'status' => 'experimental',
+        'blurb' => 'A C++23 live 2D editor and runtime prototype where the editor stays part of the game. '
+            . 'Play and build in the same loop, with SDL2, Dear ImGui and yaml-cpp.',
+        'tags' => ['C++23', 'SDL2', 'Dear ImGui', 'yaml-cpp'],
+        'repo' => 'deanblackborough/Prune',
+        'links' => [
+            ['GitHub', $me . 'Prune'],
+            ['Releases', $me . 'Prune/releases'],
+            ['Issues', $me . 'Prune/issues'],
+        ],
+    ],
+
     // ------------------------------------------------------------------------------------ Costs to Expect
     [
         'slug' => 'costs-to-expect-api',
@@ -103,23 +123,6 @@ return [
 
     // ------------------------------------------------------------------------------------ Games & experiments
     [
-        'slug' => 'prune',
-        'section' => 'games',
-        'featured' => true,
-        'name' => 'Prune',
-        'kind' => 'Editor + runtime',
-        'status' => 'experimental',
-        'blurb' => 'A C++23 live 2D editor and runtime prototype where the editor stays part of the game. '
-            . 'Play and build in the same loop, with SDL2, Dear ImGui and yaml-cpp.',
-        'tags' => ['C++23', 'SDL2', 'Dear ImGui', 'yaml-cpp'],
-        'repo' => 'deanblackborough/Prune',
-        'links' => [
-            ['GitHub', $me . 'Prune'],
-            ['Releases', $me . 'Prune/releases'],
-            ['Issues', $me . 'Prune/issues'],
-        ],
-    ],
-    [
         'slug' => 'yahtzee',
         'section' => 'games',
         'name' => 'Yahtzee Game Scorer',
@@ -127,7 +130,7 @@ return [
         'status' => 'active',
         'blurb' => 'Game scoring for Yahtzee, powered by the Costs to Expect API. Proof the API isn’t just '
             . 'for expenses.',
-        'tags' => ['Laravel', 'Costs to Expect API'],
+        'tags' => ['Laravel', 'Costs to Expect API', 'Yahtzee'],
         'repo' => 'costs-to-expect/yahtzee',
         'links' => [
             ['App', 'https://yahtzee.game-scorer.com'],
@@ -141,11 +144,25 @@ return [
         'kind' => 'App',
         'status' => 'active',
         'blurb' => 'Game scoring for Yatzy, also powered by the Costs to Expect API.',
-        'tags' => ['Laravel', 'Costs to Expect API'],
+        'tags' => ['Laravel', 'Costs to Expect API', 'Yatzy'],
         'repo' => 'costs-to-expect/yatzy',
         'links' => [
             ['App', 'https://yatzy.game-scorer.com'],
             ['GitHub', $cte . 'yatzy'],
+        ],
+    ],
+    [
+        'slug' => 'scrabble',
+        'section' => 'games',
+        'name' => 'Scrabble Game Scorer',
+        'kind' => 'App',
+        'status' => 'active',
+        'blurb' => 'Game scoring for Scrabble, also powered by the Costs to Expect API.',
+        'tags' => ['Laravel', 'Costs to Expect API', 'Scrabble'],
+        'repo' => 'costs-to-expect/scrabble',
+        'links' => [
+            ['App', 'https://scrabble.game-scorer.com'],
+            ['GitHub', $cte . 'scrabble'],
         ],
     ],
     [

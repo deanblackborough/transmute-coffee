@@ -1,5 +1,5 @@
 {
-    "generated": "2026-10-04T13:37:08+00:00",
+    "generated": "2026-10-04T17:16:29+00:00",
     "repos": {
         "costs-to-expect/api": {
             "version": "v3.22.2",
@@ -25,6 +25,15 @@
             "archived": false,
             "created": "2026-09-26",
             "pushed": "2026-10-01"
+        },
+        "costs-to-expect/scrabble": {
+            "version": "v1.00.0",
+            "released": "2026-10-04",
+            "stars": 0,
+            "license": "MIT",
+            "archived": false,
+            "created": "2026-10-04",
+            "pushed": "2026-10-04"
         },
         "costs-to-expect/website": {
             "version": "v2.02.0",
