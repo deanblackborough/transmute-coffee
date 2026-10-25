@@ -1,66 +1,66 @@
 {
-    "generated": "2026-10-04T17:16:29+00:00",
+    "generated": "2026-10-25T22:10:23+00:00",
     "repos": {
         "costs-to-expect/api": {
-            "version": "v3.22.2",
-            "released": "2026-09-30",
+            "version": "v3.24.0",
+            "released": "2026-10-25",
             "stars": 9,
             "license": "MIT",
             "archived": false,
             "created": "2018-04-11",
-            "pushed": "2026-10-02"
+            "pushed": "2026-10-25"
         },
         "costs-to-expect/budget": {
-            "version": "v1.15.0",
-            "released": "2026-09-13",
+            "version": "v1.15.1",
+            "released": "2026-10-24",
             "stars": 1,
             "license": "MIT",
             "archived": false,
             "created": "2022-07-19",
-            "pushed": "2026-09-13"
+            "pushed": "2026-10-24"
         },
         "costs-to-expect/cashflow": {
             "stars": 0,
             "license": "MIT",
             "archived": false,
             "created": "2026-09-26",
-            "pushed": "2026-10-01"
+            "pushed": "2026-10-17"
         },
         "costs-to-expect/scrabble": {
-            "version": "v1.00.0",
-            "released": "2026-10-04",
-            "stars": 0,
+            "version": "v1.02.0",
+            "released": "2026-10-25",
+            "stars": 1,
             "license": "MIT",
             "archived": false,
             "created": "2026-10-04",
-            "pushed": "2026-10-04"
+            "pushed": "2026-10-25"
         },
         "costs-to-expect/website": {
-            "version": "v2.02.0",
-            "released": "2023-07-04",
+            "version": "v2.04.0",
+            "released": "2026-10-25",
             "stars": 2,
             "license": "MIT",
             "archived": false,
             "created": "2019-03-10",
-            "pushed": "2026-09-26"
+            "pushed": "2026-10-25"
         },
         "costs-to-expect/yahtzee": {
-            "version": "v1.14.0",
-            "released": "2026-10-04",
+            "version": "v1.15.0",
+            "released": "2026-10-25",
             "stars": 2,
             "license": "MIT",
             "archived": false,
             "created": "2022-06-20",
-            "pushed": "2026-10-04"
+            "pushed": "2026-10-25"
         },
         "costs-to-expect/yatzy": {
-            "version": "v1.06",
-            "released": "2026-10-04",
+            "version": "v1.07.0",
+            "released": "2026-10-25",
             "stars": 2,
             "license": "MIT",
             "archived": false,
             "created": "2022-08-27",
-            "pushed": "2026-10-04"
+            "pushed": "2026-10-25"
         },
         "deanblackborough/MathsQuiz": {
             "stars": 2,
@@ -70,11 +70,11 @@
             "pushed": "2021-12-06"
         },
         "deanblackborough/Prune": {
-            "stars": 3,
+            "stars": 4,
             "license": "MIT",
             "archived": false,
             "created": "2026-04-02",
-            "pushed": "2026-09-09"
+            "pushed": "2026-10-18"
         },
         "deanblackborough/Prune2D": {
             "version": "v0.8.0",
