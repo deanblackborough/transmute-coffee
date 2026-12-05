@@ -17,7 +17,7 @@ $dlayer = 'https://github.com/dlayer/';
 
 return [
     // ------------------------------------------------------------------------------------ Major projects
-    // The featured projects are shown in the order they appear in this file, so Prune comes first.
+    // The featured projects are shown in the order they appear in this file: Prune, the API, then Runlog.
     [
         'slug' => 'prune',
         'section' => 'games',
@@ -35,8 +35,6 @@ return [
             ['Issues', $me . 'Prune/issues'],
         ],
     ],
-
-    // ------------------------------------------------------------------------------------ Costs to Expect
     [
         'slug' => 'costs-to-expect-api',
         'section' => 'costs-to-expect',
@@ -57,6 +55,27 @@ return [
             ['Changelog', $cte . 'api/blob/master/CHANGELOG.md'],
         ],
     ],
+    [
+        'slug' => 'runlog',
+        // Featured projects are not listed in their section, it only decides whether "Started" is shown
+        'section' => 'libraries',
+        'featured' => true,
+        'name' => 'Runlog',
+        'kind' => 'App',
+        'status' => 'active',
+        'blurb' => 'A personal running log that runs on your own hardware. It pulls your runs from Garmin, lets '
+            . 'you add your own notes and ratings, keeps everything in a database you own, and builds a pack '
+            . 'you can paste into Claude for an analysis or a training plan.',
+        'tags' => ['Python', 'FastAPI', 'Docker', 'Garmin'],
+        'repo' => 'deanblackborough/running-training-and-logs',
+        'links' => [
+            ['GitHub', $me . 'running-training-and-logs'],
+            ['Releases', $me . 'running-training-and-logs/releases'],
+            ['Issues', $me . 'running-training-and-logs/issues'],
+        ],
+    ],
+
+    // ------------------------------------------------------------------------------------ Costs to Expect
     [
         'slug' => 'costs-to-expect-budget',
         'section' => 'costs-to-expect',

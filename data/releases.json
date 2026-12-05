@@ -1,5 +1,5 @@
 {
-    "generated": "2026-10-25T22:10:23+00:00",
+    "generated": "2026-12-05T19:00:14+00:00",
     "repos": {
         "costs-to-expect/api": {
             "version": "v3.24.0",
@@ -20,11 +20,13 @@
             "pushed": "2026-10-24"
         },
         "costs-to-expect/cashflow": {
+            "version": "v0.1.2",
+            "released": "2026-11-08",
             "stars": 0,
             "license": "MIT",
             "archived": false,
             "created": "2026-09-26",
-            "pushed": "2026-10-17"
+            "pushed": "2026-11-08"
         },
         "costs-to-expect/scrabble": {
             "version": "v1.02.0",
@@ -45,13 +47,13 @@
             "pushed": "2026-10-25"
         },
         "costs-to-expect/yahtzee": {
-            "version": "v1.15.0",
-            "released": "2026-10-25",
+            "version": "v1.16.0",
+            "released": "2026-11-18",
             "stars": 2,
             "license": "MIT",
             "archived": false,
             "created": "2022-06-20",
-            "pushed": "2026-10-25"
+            "pushed": "2026-11-18"
         },
         "costs-to-expect/yatzy": {
             "version": "v1.07.0",
@@ -74,7 +76,7 @@
             "license": "MIT",
             "archived": false,
             "created": "2026-04-02",
-            "pushed": "2026-10-18"
+            "pushed": "2026-11-14"
         },
         "deanblackborough/Prune2D": {
             "version": "v0.8.0",
@@ -113,7 +115,7 @@
         "deanblackborough/gm-platformer": {
             "version": "v0.11.0",
             "released": "2025-01-11",
-            "stars": 5,
+            "stars": 6,
             "license": "MIT",
             "archived": false,
             "created": "2024-07-27",
@@ -162,6 +164,15 @@
             "created": "2017-06-01",
             "pushed": "2018-01-02"
         },
+        "deanblackborough/running-training-and-logs": {
+            "version": "v1.00.0",
+            "released": "2026-12-05",
+            "stars": 0,
+            "license": "MIT",
+            "archived": false,
+            "created": "2026-11-21",
+            "pushed": "2026-12-05"
+        },
         "deanblackborough/zf3-view-helpers": {
             "version": "v1.02.2",
             "released": "2018-05-15",
@@ -185,7 +196,7 @@
             "released": "2017-09-13",
             "stars": 3,
             "license": "MIT",
-            "archived": false,
+            "archived": true,
             "created": "2014-06-18",
             "pushed": "2018-03-11"
         },
