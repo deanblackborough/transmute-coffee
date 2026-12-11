@@ -1,5 +1,5 @@
 {
-    "generated": "2026-12-05T19:00:14+00:00",
+    "generated": "2026-12-11T23:06:56+00:00",
     "repos": {
         "costs-to-expect/api": {
             "version": "v3.24.0",
@@ -20,13 +20,13 @@
             "pushed": "2026-10-24"
         },
         "costs-to-expect/cashflow": {
-            "version": "v0.1.2",
-            "released": "2026-11-08",
+            "version": "v0.2.0",
+            "released": "2026-12-11",
             "stars": 0,
             "license": "MIT",
             "archived": false,
             "created": "2026-09-26",
-            "pushed": "2026-11-08"
+            "pushed": "2026-12-11"
         },
         "costs-to-expect/scrabble": {
             "version": "v1.02.0",
@@ -76,7 +76,7 @@
             "license": "MIT",
             "archived": false,
             "created": "2026-04-02",
-            "pushed": "2026-11-14"
+            "pushed": "2026-12-11"
         },
         "deanblackborough/Prune2D": {
             "version": "v0.8.0",
@@ -165,13 +165,13 @@
             "pushed": "2018-01-02"
         },
         "deanblackborough/running-training-and-logs": {
-            "version": "v1.00.0",
-            "released": "2026-12-05",
+            "version": "v1.04.0",
+            "released": "2026-12-11",
             "stars": 0,
             "license": "MIT",
             "archived": false,
             "created": "2026-11-21",
-            "pushed": "2026-12-05"
+            "pushed": "2026-12-11"
         },
         "deanblackborough/zf3-view-helpers": {
             "version": "v1.02.2",
