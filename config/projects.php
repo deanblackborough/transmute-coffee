@@ -17,7 +17,7 @@ $dlayer = 'https://github.com/dlayer/';
 
 return [
     // ------------------------------------------------------------------------------------ Major projects
-    // The featured projects are shown in the order they appear in this file: Prune, the API, then Runlog.
+    // The featured projects are shown in the order they appear in this file: Prune, the API, Runlog, then Copper Call.
     [
         'slug' => 'prune',
         'section' => 'games',
@@ -72,6 +72,24 @@ return [
             ['GitHub', $me . 'running-training-and-logs'],
             ['Releases', $me . 'running-training-and-logs/releases'],
             ['Issues', $me . 'running-training-and-logs/issues'],
+        ],
+    ],
+    [
+        'slug' => 'copper-call',
+        // Featured while it is being actively built, drop 'featured' to move it to Libraries & tooling
+        'section' => 'libraries',
+        'featured' => true,
+        'name' => 'Copper Call',
+        'kind' => 'App',
+        'status' => 'experimental',
+        'blurb' => 'A fast, responsive HTTP client written in Rust with egui, built to do what I need without '
+            . 'the features I don’t. Very early, only tried on macOS so far.',
+        'tags' => ['Rust', 'egui', 'HTTP'],
+        'repo' => 'deanblackborough/copper-call',
+        'links' => [
+            ['GitHub', $me . 'copper-call'],
+            ['Releases', $me . 'copper-call/releases'],
+            ['Issues', $me . 'copper-call/issues'],
         ],
     ],
 

@@ -51,7 +51,7 @@ foreach ($groups as $group) {
             'number' => 1,
             'id' => 'major-projects-title',
             'title' => 'Major projects',
-            'blurb' => 'The three big ones: Prune, a live 2D editor and runtime, the open source API behind Costs to Expect, and Runlog, a self-hosted running log built on Garmin data.',
+            'blurb' => 'The four big ones: Prune, a live 2D editor and runtime, the open source API behind Costs to Expect, Runlog, a self-hosted running log built on Garmin data, and Copper Call, an HTTP client written in Rust.',
         ]) ?>
         <div class="mt-10 space-y-6">
 <?php foreach ($featured as $i => $project): ?>

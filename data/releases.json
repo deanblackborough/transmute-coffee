@@ -1,5 +1,5 @@
 {
-    "generated": "2026-12-11T23:06:56+00:00",
+    "generated": "2026-12-24T21:20:02+00:00",
     "repos": {
         "costs-to-expect/api": {
             "version": "v3.24.0",
@@ -47,13 +47,13 @@
             "pushed": "2026-10-25"
         },
         "costs-to-expect/yahtzee": {
-            "version": "v1.16.0",
-            "released": "2026-11-18",
+            "version": "v1.17.0",
+            "released": "2026-12-13",
             "stars": 2,
             "license": "MIT",
             "archived": false,
             "created": "2022-06-20",
-            "pushed": "2026-11-18"
+            "pushed": "2026-12-13"
         },
         "costs-to-expect/yatzy": {
             "version": "v1.07.0",
@@ -76,7 +76,7 @@
             "license": "MIT",
             "archived": false,
             "created": "2026-04-02",
-            "pushed": "2026-12-11"
+            "pushed": "2026-12-24"
         },
         "deanblackborough/Prune2D": {
             "version": "v0.8.0",
@@ -95,6 +95,13 @@
             "archived": false,
             "created": "2017-10-31",
             "pushed": "2018-01-21"
+        },
+        "deanblackborough/copper-call": {
+            "stars": 0,
+            "license": "MIT",
+            "archived": false,
+            "created": "2026-12-24",
+            "pushed": "2026-12-24"
         },
         "deanblackborough/costs-to-expect-web-app": {
             "stars": 0,
@@ -165,13 +172,13 @@
             "pushed": "2018-01-02"
         },
         "deanblackborough/running-training-and-logs": {
-            "version": "v1.04.0",
-            "released": "2026-12-11",
-            "stars": 0,
+            "version": "v1.06.0",
+            "released": "2026-12-16",
+            "stars": 1,
             "license": "MIT",
             "archived": false,
             "created": "2026-11-21",
-            "pushed": "2026-12-11"
+            "pushed": "2026-12-16"
         },
         "deanblackborough/zf3-view-helpers": {
             "version": "v1.02.2",
